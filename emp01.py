@@ -1,0 +1,7 @@
+num1=input("enter employee name: ")
+salary=input("enter employee salary:")
+id=input("enter employee ID:")
+print("\n--- Employee details:")
+print(f"Name:{num1}")
+print(f"Salary:{salary}")
+print(f"ID:{id}")
